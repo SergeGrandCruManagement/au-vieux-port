@@ -188,3 +188,6 @@ main #m590 h4,main .uc-content h4:not(.wk-h4){color:var(--bordeaux)}
 main .avp-sig .knop:hover{background:var(--bordeaux);color:#fff}
 main .avp-team .more a,main .avp-sig .meer{color:var(--bordeaux-licht)}
 .uc-row[data-id="210"] p{color:#fff}
+/* menubalk en uitklapmenu */
+#m407 .uc-content,#m407 .uc-content *{color:var(--bordeaux) !important}
+#m407 a:hover,#m407 a:hover *,#m407 a:focus-visible{color:var(--bordeaux-licht) !important;text-decoration:underline;text-underline-offset:4px}
