@@ -146,3 +146,16 @@ form .mr-invalid{outline:2px solid #8C6B3A !important;outline-offset:1px}
 /* mobiel: ankers niet onder de vaste kopbalk laten vallen */
 @media (max-width:991px){html{scroll-padding-top:130px}}
 
+
+/* menubalk: acht items op een regel, lettergrootte per taal */
+@media (min-width:992px){#m407 .module{max-width:100% !important}#m407 .uc-content p{white-space:nowrap}
+html #m407 .uc-content,html #m407 .uc-content *{font-size:13.5px !important}
+html[lang^="en"] #m407 .uc-content,html[lang^="en"] #m407 .uc-content *{font-size:14px !important}
+html[lang^="fr"] #m407 .uc-content,html[lang^="fr"] #m407 .uc-content *{font-size:13px !important}
+html[lang="de"] #m407 .uc-content,html[lang="de"] #m407 .uc-content *{font-size:12px !important}}
+@media (min-width:1280px){html #m407 .uc-content,html #m407 .uc-content *{font-size:17px !important}
+html[lang^="en"] #m407 .uc-content,html[lang^="en"] #m407 .uc-content *{font-size:18px !important}
+html[lang^="fr"] #m407 .uc-content,html[lang^="fr"] #m407 .uc-content *{font-size:16px !important}
+html[lang="de"] #m407 .uc-content,html[lang="de"] #m407 .uc-content *{font-size:15px !important}}
+/* gsm-menu open: cookiemelding niet over de menu-items */
+body.avp-open #cc-bar{display:none !important}
