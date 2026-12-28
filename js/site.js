@@ -199,7 +199,7 @@
   /* 8. contactformulier
      FORMULIER_URL = het adres van Formspree (https://formspree.io/f/...).
      Leeg: de knop opent een e-mail in het mailprogramma van de bezoeker. */
-  var FORMULIER_URL = '';
+  var FORMULIER_URL = 'https://formspree.io/f/mwlbyvoq';
   var FORMULIER_MAIL = 'info@restaurantauvieuxport.be';
   var FT = {
     nl: { subj: 'Bericht via de website', bezig: 'Bezig met verzenden…', ok: 'Bedankt, uw bericht is verzonden. Wij antwoorden zo snel mogelijk.', fout: 'Uw bericht kon niet worden verzonden. Mail ons rechtstreeks op ', velden: 'Vul alle velden in, met een geldig e-mailadres.', mail: 'Uw mailprogramma opent met uw bericht. Gebeurt er niets? Mail ons dan rechtstreeks op ' },
